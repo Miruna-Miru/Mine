@@ -1,0 +1,46 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #0f0f0f;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Gradient name on left */
+.nav-name {
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c8f560, #a8facc, #00c980);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-family: 'Outfit', sans-serif;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 60px;
+  font-size: 20px;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.4s;
+  position: relative;
+}
+
+.nav-menu li a:hover {
+  background: linear-gradient(135deg, #c8f560, #a8facc, #00c980);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

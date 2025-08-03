@@ -1,0 +1,65 @@
+.edu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 170px;
+
+}
+
+.edu-title {
+    position: relative;
+}
+
+.edu-title h1 {
+    padding: 0px 30px;
+    font-size: 70px;
+    font-weight: 500;
+}
+
+.edu-format {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 60px;
+    border-radius: 10px;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.edu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.edu-format h4 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.edu-format h3 {
+    font-size: 38px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #d9f99d, #a7f3d0, #6ee7b7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+.edu-format p{
+    color: #d4d4d4;
+    font-size:24px;
+    line-height: 40px;
+    max-width: 300;
+}
+
+.edu-format:hover{
+    border:2px solid #6ee7b7;
+    transform: scale(1.025);
+    transition: 0.4s;
+
+}

@@ -1,0 +1,27 @@
+
+*{
+  margin :0;
+  padding: 0;
+  
+}
+/* Prevent horizontal overflow globally */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+body
+{
+  height: 100vh;
+  background-color: black;
+  color: white;
+  font-family: 'outfit';
+ 
+}
