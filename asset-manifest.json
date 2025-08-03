@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Mine/static/css/main.be8d33d4.css",
+    "main.js": "/Mine/static/js/main.065af3a0.js",
+    "static/js/453.44863491.chunk.js": "/Mine/static/js/453.44863491.chunk.js",
+    "static/media/miru3.jpg": "/Mine/static/media/miru3.7affdb1f08c4bdef071a.jpg",
+    "static/media/Mirunalini_resume.pdf": "/Mine/static/media/Mirunalini_resume.0d9d20b6f351a68e1254.pdf",
+    "static/media/studentRepo.png": "/Mine/static/media/studentRepo.be752d8eb00a4793efa3.png",
+    "static/media/nextStep.jpg": "/Mine/static/media/nextStep.451a1553d3b385f1f6d0.jpg",
+    "static/media/github.png": "/Mine/static/media/github.44eee0c4a6c25b0d7347.png",
+    "static/media/mail.png": "/Mine/static/media/mail.e8779962fbb49839e811.png",
+    "static/media/linkedin.png": "/Mine/static/media/linkedin.f249b38224ca41a0b909.png",
+    "static/media/miru.jpg": "/Mine/static/media/miru.cadc36276e4ab551e0f5.jpg",
+    "index.html": "/Mine/index.html",
+    "main.be8d33d4.css.map": "/Mine/static/css/main.be8d33d4.css.map",
+    "main.065af3a0.js.map": "/Mine/static/js/main.065af3a0.js.map",
+    "453.44863491.chunk.js.map": "/Mine/static/js/453.44863491.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be8d33d4.css",
+    "static/js/main.065af3a0.js"
+  ]
+}
